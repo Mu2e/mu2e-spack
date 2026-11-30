@@ -20,6 +20,10 @@ class Kinkal(CMakePackage):
     version("develop", branch="main", get_full_repo=True)
 
     version(
+        "3.10.0",
+        sha256="40bec2acc507167ffd2564273e0f1b553b3f45b737e17cecf2d5fdfc9a9d6e37",
+    )
+    version(
         "3.9.2",
         sha256="34cbce80fa825a26c4578f98ad16d11e64682c15063e9181f7f1ccb674cda089",
     )
