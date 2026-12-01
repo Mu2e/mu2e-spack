@@ -27,6 +27,7 @@ class OtsdaqMu2eStm(CMakePackage):
 
     version("develop", branch="develop", get_full_repo=True)
 
+    version("v6_01_00", commit="0b926380c6acb300e58f8dc263ed1c642c945d92")
     version("v6_00_00", commit="a86e487ca5e5a8d28a7c4e03cd880c669d06ec06")
     version("v5_02_01", commit="cc3a6efbe696893f007cade8652239d9cdafecdc")
     version("v5_02_00", commit="66dbbe7bccf1ccf614e336cd3a1d65e9d65c9c48")

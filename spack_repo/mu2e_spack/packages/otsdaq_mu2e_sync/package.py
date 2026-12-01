@@ -27,6 +27,7 @@ class OtsdaqMu2eSync(CMakePackage):
 
     version("develop", branch="develop", get_full_repo=True)
 
+    version("v1_03_00", commit="3fb5b0d37837483f6aacd2ce06e0c4795552ac39")
     version("v1_02_00", commit="732f0e6a9d3fcb321699d0c78341869e4fe5625f")
     version("v1_01_01", commit="352f82f8f26e30704d28ac5035aa261f14379a54")
     version("v1_01_00", commit="a4f6c00a3ead92b54386e6f81aa5e3b5a93422ca")

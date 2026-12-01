@@ -28,6 +28,7 @@ class Offline(CMakePackage):
         "develop", branch="main", get_full_repo=True
     )  # spack-mpd expects develop version
 
+    version("13.48.00", commit="e099a585b75bc2c2e283ed83c748d77106000039")
     version("13.40.00", commit="8fdf0eadfc1758810cacd7da6cdedc6895ac4862")
     version("13.38.00", commit="39992bc7fb0ecf9229e4f41edf1feed14d073d46")
     version("13.35.00", commit="da434b83003f1e47302b5c0c4c63114ced9a005c")
@@ -86,9 +87,10 @@ class Offline(CMakePackage):
     depends_on("kinkal@3.5.1", when="@13.00.08")
     depends_on("kinkal@3.6.0", when="@13.01:13.35.99")
     depends_on("kinkal@3.7.0", when="@13.38.00")
-    depends_on("kinkal@3.8.0", when="@13.40:")
-    depends_on("kinkal@3.8.0,develop", when="@develop")  # UPDATE AS NEEDED
-    depends_on("kinkal@3.8.0,main", when="@main")  # UPDATE AS NEEDED
+    depends_on("kinkal@3.8.0", when="@13.40.00")
+    depends_on("kinkal@3.9.2", when="@13.48.00")
+    depends_on("kinkal@3.9.2,develop", when="@develop")  # UPDATE AS NEEDED
+    depends_on("kinkal@3.9.2,main", when="@main")  # UPDATE AS NEEDED
 
     depends_on("btrk", when="@:13.00.09")
     depends_on("gallery")

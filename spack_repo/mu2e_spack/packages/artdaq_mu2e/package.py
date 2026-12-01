@@ -34,6 +34,7 @@ class ArtdaqMu2e(CMakePackage):
 
     version("develop", branch="develop", get_full_repo=True)
 
+    version("v7_07_00", commit="1dca585554cf6493a331205d596c386abab3e798")
     version("v7_06_00", commit="f9eb854a31bab3396067958c748c569d8c1d8749")
     version("v7_05_00", commit="55d98f478e10e77b90af3fe6ab70401194a0ffdf")
     version("v7_04_00", commit="5039e31af1824412a00a980a1be280b1f4653e91")

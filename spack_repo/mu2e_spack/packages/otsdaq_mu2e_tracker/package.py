@@ -29,6 +29,7 @@ class OtsdaqMu2eTracker(CMakePackage):
 
     version("develop", branch="develop", get_full_repo=True)
 
+    version("v9_02_00", commit="9fbffbd8769e414624cf12bc4ba3ca058f90600d")
     version("v9_01_00", commit="1696376437dc656307276078b871013dca250d1a")
     version("v9_00_00", commit="e802c6ffd57ac139544745680a5ed84ccfd6081d")
     version("v8_02_00", commit="4fb172c6dc1c650588a3cac90b076911a65ee51b")

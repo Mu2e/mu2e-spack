@@ -32,6 +32,7 @@ class Mu2eTrigConfig(CMakePackage):
         "develop", branch="main", get_full_repo=True
     )  # spack-mpd expects develop version
 
+    version("v8_15_00", commit="d6065d04633e255d6a6b72bfe1dc94c5a87c0bee")
     version("v8_10_00", commit="3b4e739304c591bb55493f078696ed2acbb5ab56")
     version("v8_09_00", commit="5886a17970be6f96c15068165a27bf715a8176c0")
     version("v8_08_00", commit="765aec7ade1a4ee7ec5170df3980de62b8f0932d")

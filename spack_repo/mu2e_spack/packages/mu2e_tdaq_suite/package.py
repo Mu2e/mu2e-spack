@@ -13,6 +13,7 @@ class Mu2eTdaqSuite(BundlePackage):
     """The Mu2e TDAQ Suite, the software used for Mu2e trigger and data acquisition"""
 
     version("develop")
+    version("v17_00_00")
     version("v16_00_00")
     version("v15_00_00")
     version("v14_00_00")
@@ -58,7 +59,7 @@ class Mu2eTdaqSuite(BundlePackage):
     # The artdaq Dependency
     variant(
         "artdaq",
-        default="41200",
+        default="41300",
         values=(
             "0",
             "40000",
@@ -74,10 +75,12 @@ class Mu2eTdaqSuite(BundlePackage):
             "41000",
             "41100",
             "41200",
+            "41300",
         ),
         multi=False,
         description="Artdaq suite version to use",
     )
+    depends_on("artdaq-suite@v4_13_00", when="artdaq=41300")
     depends_on("artdaq-suite@v4_12_00", when="artdaq=41200")
     depends_on("artdaq-suite@v4_11_00", when="artdaq=41100")
     depends_on("artdaq-suite@v4_10_00", when="artdaq=41000")
@@ -114,10 +117,12 @@ class Mu2eTdaqSuite(BundlePackage):
             "31000",
             "31100",
             "31200",
+            "40000",
         ),
         multi=False,
         description="Otsdaq version to use",
     )
+    depends_on("otsdaq-suite@v4_00_00", when="otsdaq=40000")
     depends_on("otsdaq-suite@v3_12_00", when="otsdaq=31200")
     depends_on("otsdaq-suite@v3_11_00", when="otsdaq=31100")
     depends_on("otsdaq-suite@v3_10_00", when="otsdaq=31000")
@@ -148,6 +153,22 @@ class Mu2eTdaqSuite(BundlePackage):
         depends_on("py-cmake-format")
 
     # Bundle package, list packages that are part of the bundle
+    with when("@v17_00_00"):
+        depends_on("artdaq-core-mu2e@v9_10_00")
+        depends_on("mu2e-pcie-utils@v9_04_00")
+        depends_on("artdaq-mu2e@v7_07_00")
+        depends_on("otsdaq-mu2e@v11_06_00")
+        depends_on("otsdaq-mu2e-calorimeter@v9_03_00")
+        depends_on("otsdaq-mu2e-crv@v6_05_00")
+        depends_on("otsdaq-mu2e-extmon@v5_03_00")
+        depends_on("otsdaq-mu2e-sync@v1_03_00")
+        depends_on("otsdaq-mu2e-stm@v6_01_00")
+        depends_on("offline@13.48.00~g4", when="~g4")
+        depends_on("offline@13.48.00+g4", when="+g4")
+        depends_on("otsdaq-mu2e-tracker@v9_02_00")
+        depends_on("otsdaq-mu2e-dqm@v7_07_00")
+        depends_on("otsdaq-mu2e-trigger@v7_05_00")
+        depends_on("mu2e-trig-config@v8_15_00")
     with when("@v16_00_00"):
         depends_on("artdaq-core-mu2e@v9_08_01")
         depends_on("mu2e-pcie-utils@v9_03_00")

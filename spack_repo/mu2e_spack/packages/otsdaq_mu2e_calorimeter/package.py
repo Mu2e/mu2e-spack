@@ -27,6 +27,7 @@ class OtsdaqMu2eCalorimeter(CMakePackage):
 
     version("develop", branch="develop", get_full_repo=True)
 
+    version("v9_03_00", commit="50f6f7cece6932c961d6885f2030b4016634350d")
     version("v9_02_00", commit="1187470b1b81072e61a526a9052606163414f595")
     version("v9_01_00", commit="a8b6a1f984cb4a8b56fed47a02deacb7725f957b")
     version("v9_00_00", commit="4e99f2ce1a2cf295986db6e93caf4ba396889779")

@@ -34,6 +34,7 @@ class ArtdaqCoreMu2e(CMakePackage):
 
     version("develop", branch="develop", get_full_repo=True)
 
+    version("v9_10_00", commit="5aee221e780b0164256d75377cd827c2112e99b6")
     version("v9_08_01", commit="dd08d0f5bf49896bc3040bc5ab2361ead68587f8")
     version("v9_08_00", commit="7aa131bdf840df7bd35d93894dccfadecde7e6f0")
     version("v9_07_00", commit="d1e489568f28cb7beda6f192c09078ccded7ab93")
