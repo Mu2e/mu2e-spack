@@ -6,7 +6,8 @@
 import os
 
 from spack.package import *
-from spack.build_systems.cmake import CMakeBuilder as _SpackCMakeBuilder
+from spack_repo.builtin.build_systems.cmake import CMakePackage
+from spack_repo.builtin.build_systems.cmake import CMakeBuilder as _SpackCMakeBuilder
 
 
 class G4beamline(CMakePackage):
