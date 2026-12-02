@@ -28,7 +28,7 @@ class Offline(CMakePackage):
         "develop", branch="main", get_full_repo=True
     )  # spack-mpd expects develop version
 
-    version("13.48.00", commit="e099a585b75bc2c2e283ed83c748d77106000039")
+    version("13.48.00", commit="93f5ef52aec0c0e6d952de0f9ad5cc983c674f23")
     version("13.40.00", commit="8fdf0eadfc1758810cacd7da6cdedc6895ac4862")
     version("13.38.00", commit="39992bc7fb0ecf9229e4f41edf1feed14d073d46")
     version("13.35.00", commit="da434b83003f1e47302b5c0c4c63114ced9a005c")
