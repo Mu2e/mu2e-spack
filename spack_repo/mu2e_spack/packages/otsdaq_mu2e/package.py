@@ -91,11 +91,13 @@ class OtsdaqMu2e(CMakePackage):
     depends_on("otsdaq-components@v3_00_00:,develop", when="@v4_00_00:,develop")
     depends_on("otsdaq-epics@:v2_99_00", when="@:v3_99_00")
     depends_on("otsdaq-epics@v3_00_00:,develop", when="@v4_00_00:,develop")
+    depends_on("otsdaq-artdaqinterface", when="@v11_06_00:,develop")
     depends_on("otsdaq-suite")
 
     depends_on("artdaq-mu2e@:v3_99_00", when="@:v3_99_00")
     depends_on("artdaq-mu2e@v4_00_00:,develop", when="@v4_00_00:,develop")
 
+    depends_on("postgresql")
     depends_on("cppzmq", type="build")
 
     def cmake_args(self):
