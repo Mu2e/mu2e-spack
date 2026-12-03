@@ -100,7 +100,7 @@ class Mu2eTdaqSuite(BundlePackage):
     # The otsdaq Dependency
     variant(
         "otsdaq",
-        default="31200",
+        default="40000",
         values=(
             "0",
             "30000",
