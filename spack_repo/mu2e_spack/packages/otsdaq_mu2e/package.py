@@ -34,7 +34,7 @@ class OtsdaqMu2e(CMakePackage):
 
     version("develop", branch="develop", get_full_repo=True)
 
-    version("v11_06_00", commit="4c5d3feda50968ad17af22a11c6a31ea2af00852")
+    version("v11_06_00", commit="948e0f42ffbf60a9d23a8f1e84e5e532dbb56640")
     version("v11_05_00", commit="2e9cbac079523d51516bea994f402832d70659d8")
     version("v11_04_00", commit="c714eaec44797d7e141c20958c94154b17bc0de8")
     version("v11_03_00", commit="01f95a721449f6b2f8d1dfd8d4f0d8bd3858114b")
